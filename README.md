@@ -10,7 +10,7 @@ All three show **POC, Value Area High / Low, total volume and delta**, and use r
 
 📺 **YouTube: [@BaruiFX](https://www.youtube.com/@BaruiFX)**: live markets, futures and analysis. Subscribe to see these tools used in real trading.
 
-⬇️ **[Download BaruiFXVolumeProfile.zip](download/BaruiFXVolumeProfile.zip)**
+⬇️ **[Download the latest version (Releases)](https://github.com/esaf-commits/BaruiFX-VolumeProfile/releases/latest)**
 
 ---
 
@@ -47,7 +47,7 @@ Works on any instrument; it was made and tested on **NQ / MNQ and ES / MES**.
 
 ## Installation
 
-1. Download **[BaruiFXVolumeProfile.zip](download/BaruiFXVolumeProfile.zip)** (click the file, then the **Download** button on the right). **Do not unzip it.**
+1. Go to **[Releases](https://github.com/esaf-commits/BaruiFX-VolumeProfile/releases/latest)** and under **Assets** click **BaruiFXVolumeProfile.zip** to download it. **Do not unzip it.**
 2. In NinjaTrader 8 open **Tools → Import → NinjaScript Add-On…**
 3. Select the downloaded `BaruiFXVolumeProfile.zip` and confirm.
 4. Restart NinjaTrader when it asks.
